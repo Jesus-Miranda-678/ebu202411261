@@ -1,6 +1,7 @@
 package com.bulkflow.supply.platform.u202411261.supply.Infrastructure.Persistance.jpa.Entities;
 
 import com.bulkflow.supply.platform.u202411261.shared.infrastructure.persistence.jpa.entities.AuditableAbstractPersistenceEntity;
+import com.bulkflow.supply.platform.u202411261.supply.Domian.Model.ValueObjects.DispatchStatus;
 import com.bulkflow.supply.platform.u202411261.supply.Infrastructure.Persistance.jpa.Embeddables.MaterialQuantityperistanceEmbeddable;
 import jakarta.persistence.*;
 import lombok.Generated;
@@ -30,6 +31,6 @@ public class DispatchOrderPersitencenEntity  extends AuditableAbstractPersistenc
     private MaterialQuantityperistanceEmbeddable requestedQuantity;
 
     @Column(name = "dispatch_status", nullable = false)
-    private String diuspatchStatus;
+    private DispatchStatus diuspatchStatus;
 
 }
