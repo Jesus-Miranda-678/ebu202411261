@@ -4,7 +4,6 @@ import com.bulkflow.supply.platform.u202411261.supply.Domian.Model.ValueObjects.
 import com.bulkflow.supply.platform.u202411261.supply.Domian.Model.ValueObjects.MaterialQuantity;
 
 import java.math.BigDecimal;
-import java.security.PublicKey;
 
 public class DispatchOrder {
     private Long id;
@@ -23,12 +22,12 @@ public class DispatchOrder {
     }
 
 
-    public DispatchOrder( Long SiloId, BigDecimal quantity, String unit, DispatchStatus diuspatchStatus  ) {
+    public DispatchOrder( Long SiloId, BigDecimal quantity, String unit, DispatchStatus dispatchStatus) {
 
 
         this.SiloId = SiloId;
         this.requestedQuantity = new MaterialQuantity(quantity, unit);
-        this.diuspatchStatus = diuspatchStatus;
+        this.diuspatchStatus = dispatchStatus;
     }
 }
 
