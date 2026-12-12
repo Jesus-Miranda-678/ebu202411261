@@ -30,6 +30,7 @@ public class DispatchOrderPersitencenEntity  extends AuditableAbstractPersistenc
     })
     private MaterialQuantityperistanceEmbeddable requestedQuantity;
 
+    @Enumerated(EnumType.STRING)
     @Column(name = "dispatch_status", nullable = false)
     private DispatchStatus diuspatchStatus;
 

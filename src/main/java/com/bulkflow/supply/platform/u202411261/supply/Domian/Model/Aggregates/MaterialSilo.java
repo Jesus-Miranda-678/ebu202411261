@@ -28,4 +28,5 @@ public class MaterialSilo extends AbstractDomainAggregateRoot<MaterialSilo>
         this.avalilableQuantity = new MaterialQuantity(quantity, unit);
     }
 
+
 }
