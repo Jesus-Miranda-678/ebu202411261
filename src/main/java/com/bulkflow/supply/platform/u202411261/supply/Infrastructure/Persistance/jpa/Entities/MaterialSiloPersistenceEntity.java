@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 @Entity
-@Table(name = "DispatchOrders")
+@Table(name = "material_silo")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -29,6 +29,7 @@ public class MaterialSiloPersistenceEntity {
             @AttributeOverride(name = "unit", column = @Column(name = "available_unit"))
     })
     private MaterialQuantity avalilableQuantity;
+
     @Column(name = "active_order_id", nullable = false)
     private long activeOrderId;
 }
