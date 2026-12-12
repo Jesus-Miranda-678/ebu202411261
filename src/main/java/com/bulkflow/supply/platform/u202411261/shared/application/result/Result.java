@@ -1,5 +1,7 @@
 package com.bulkflow.supply.platform.u202411261.shared.application.result;
 
+import org.jspecify.annotations.NullMarked;
+
 import java.util.Optional;
 import java.util.function.Function;
 

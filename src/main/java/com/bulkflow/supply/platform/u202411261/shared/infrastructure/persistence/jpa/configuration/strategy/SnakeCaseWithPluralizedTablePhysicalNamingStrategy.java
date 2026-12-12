@@ -3,7 +3,6 @@ package com.bulkflow.supply.platform.u202411261.shared.infrastructure.persistenc
 import org.hibernate.boot.model.naming.Identifier;
 import org.hibernate.boot.model.naming.PhysicalNamingStrategy;
 import org.hibernate.engine.jdbc.env.spi.JdbcEnvironment;
-import static io.github.encryptorcode.pluralize.Pluralize.pluralize;
 
 /**
  * Snake Case With Pluralized Table Physical Naming Strategy
@@ -25,7 +24,7 @@ public class SnakeCaseWithPluralizedTablePhysicalNamingStrategy implements Physi
 
     @Override
     public Identifier toPhysicalTableName(Identifier identifier, JdbcEnvironment jdbcEnvironment) {
-        return this.toSnakeCase(this.toPlural(identifier));
+        return this.toSnakeCase(identifier);
     }
 
     @Override
@@ -60,8 +59,5 @@ public class SnakeCaseWithPluralizedTablePhysicalNamingStrategy implements Physi
      * @param identifier Identifier
      * @return Identifier
      */
-    private Identifier toPlural(final Identifier identifier) {
-        final String newName = pluralize(identifier.getText());
-        return Identifier.toIdentifier(newName);
-    }
+
 }

@@ -1,7 +1,7 @@
 package com.bulkflow.supply.platform.u202411261.shared.interfaces.rest.transform;
 
-import com.acme.center.platform.shared.application.result.ApplicationError;
-import com.acme.center.platform.shared.application.result.Result;
+import com.bulkflow.supply.platform.u202411261.shared.application.result.ApplicationError;
+import com.bulkflow.supply.platform.u202411261.shared.application.result.Result;
 import org.jspecify.annotations.NullMarked;
 import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ResponseEntity;

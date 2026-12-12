@@ -1,4 +1,4 @@
-package com.acme.center.platform.shared.application.result;
+package com.bulkflow.supply.platform.u202411261.shared.application.result;
 
 import org.jspecify.annotations.NullMarked;
 
