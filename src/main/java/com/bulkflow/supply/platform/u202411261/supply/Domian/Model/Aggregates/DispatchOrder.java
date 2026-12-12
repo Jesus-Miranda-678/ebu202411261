@@ -28,7 +28,7 @@ public class DispatchOrder {
 
         this.SiloId = SiloId;
         this.requestedQuantity = new MaterialQuantity(quantity, unit);
-        this.diuspatchStatus = dispatchStatus;
+        this.diuspatchStatus = DispatchStatus.PENDING;
     }
     public DispatchOrder reconstitute(Long id ,DispatchStatus diuspatchStatus, MaterialQuantity requestedQuantity, Long siloId)
     {
