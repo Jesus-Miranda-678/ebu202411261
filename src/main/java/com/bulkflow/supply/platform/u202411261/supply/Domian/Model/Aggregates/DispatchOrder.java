@@ -15,7 +15,8 @@ public class DispatchOrder {
 
 
 
-    public DispatchOrder(DispatchStatus diuspatchStatus, MaterialQuantity requestedQuantity, Long siloId) {
+    public DispatchOrder(Long id, DispatchStatus diuspatchStatus, MaterialQuantity requestedQuantity, Long siloId) {
+        this.id = id;
         this.diuspatchStatus = diuspatchStatus;
         this.requestedQuantity = requestedQuantity;
         SiloId = siloId;
@@ -29,5 +30,11 @@ public class DispatchOrder {
         this.requestedQuantity = new MaterialQuantity(quantity, unit);
         this.diuspatchStatus = dispatchStatus;
     }
+    public DispatchOrder reconstitute(Long id ,DispatchStatus diuspatchStatus, MaterialQuantity requestedQuantity, Long siloId)
+    {
+        return new DispatchOrder(id, diuspatchStatus, requestedQuantity, siloId);
+
+    }
+
 }
 
